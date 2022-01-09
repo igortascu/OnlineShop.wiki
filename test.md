@@ -1,0 +1,6 @@
+![Admin cartview](https://user-images.githubusercontent.com/69773416/148698723-5a2e4c35-d9e6-4ea2-ade5-93c5ae35ddcf.png)
+![Admin view page](https://user-images.githubusercontent.com/69773416/148698724-0e8ccbe6-cb9a-483d-99ff-56892bed8276.png)
+![Cart page](https://user-images.githubusercontent.com/69773416/148698726-7ed78eec-24a0-4b32-8873-005cb620e38f.png)
+![Homepage](https://user-images.githubusercontent.com/69773416/148698727-3af6706c-7b1d-4530-ae5e-dc409ce65eae.png)
+![Login Page](https://user-images.githubusercontent.com/69773416/148698728-9d63e25c-7084-455a-8914-badd673f99ca.png)
+![Signup page](https://user-images.githubusercontent.com/69773416/148698729-f969875c-1464-45a3-8d24-4fd4b7ef8034.png)
